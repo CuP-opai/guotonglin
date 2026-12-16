@@ -1,0 +1,117 @@
+.theme {
+  border: 0;
+  cursor: pointer;
+  font-size: 23px;
+  color: var(--ink);
+  background: none;
+}
+.brandimg {
+  background: white;
+  width: 44px;
+  height: 44px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  object-fit: contain;
+}
+.brandimg.large {
+  width: 140px;
+  height: 140px;
+  margin: auto;
+  padding: 22px;
+  border-radius: 32px;
+}
+.shot {
+  width: 100%;
+  max-width: 920px;
+  margin: 20px auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.fields,
+.conversation form {
+  display: grid;
+  gap: 12px;
+  max-width: 560px;
+  margin: 18px 0;
+}
+.conversation {
+  max-width: 800px;
+  line-height: 2;
+}
+.conversation form {
+  grid-template-columns: 1fr auto auto;
+  max-width: none;
+}
+.conversation .chips {
+  margin-top: 18px;
+}
+html.dark {
+  color-scheme: dark;
+  --bg: #0d1422;
+  --bg-soft: #222e43;
+  --ink: #edf3ff;
+  --ink-2: #c6d0e4;
+  --ink-3: #a8b6cf;
+  --line: #34425c;
+  --accent: #93adff;
+  --accent-dark: #7797fa;
+}
+.dark
+  :is(
+    .site-header,
+    .tool-card,
+    .cart-panel,
+    .login-box,
+    .admin-top,
+    .admin-body,
+    .admin-main,
+    .admin-panel,
+    .admin-stat,
+    .feature-card,
+    .example-item,
+    .filter-tab,
+    .sorters select,
+    .btn-ghost,
+    .section-soft,
+    .admin-layout,
+    .diff,
+    .site-footer
+  ) {
+  background: #172237;
+  color: var(--ink);
+}
+.dark :is(.btn-primary, .filter-tab.active, .brand .logo) {
+  background: #475fc9;
+  color: white;
+}
+.dark .admin-menu a.active {
+  background: #335cbe;
+}
+.dark .login-page {
+  background: #0d1422;
+}
+.dark .diff {
+  background: #263858 !important;
+}
+.dark :is(.tool-tag, .cart-item, .notice-item) {
+  color: var(--ink-2);
+}
+.dark .btn-ghost:hover {
+  background: #34486d;
+}
+@media (max-width: 1040px) {
+  .nav-links {
+    gap: 12px;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+}
+.dark .admin-card,
+.dark .admin-layout {
+  background: #172237;
+}
+.dark .admin-body {
+  background: #0d1422;
+}
